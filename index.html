@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Shop</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <!-- Cart bar -->
+        <div id="cart-bar">
+            <button id="basket-btn">🛒 <span id="cart-count">0</span></button>
+            <button id="clear-basket-btn">Clear Basket</button>
+        </div>
+
+        <!-- Notification div (hidden by default) -->
+        <div id="cart-notification" class="hidden">Item added to cart!</div>
+
+        <!-- header section -->
+
+        <header class="shop-header" id="top">
+            
+
+            <nav class="nav-bar">
+                <div class="logo"><a href="#top">MyShop</a></div>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+            </nav>
+
+        </header>
+
+        <main>
+
+        <section class="hero">
+            <h1>Sign up below</h1>
+            <form id="signup-form">
+                <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required>
+                <button type="submit">Sign up</button>
+            </form>
+
+        </section>
+
+            <section id="features">
+                <h1>Our Features</h1>
+                <h2>Why Choose Us?</h2>
+                <div class="features-container">
+                    <div class="feature-item">
+                        <span class="icon">⚡</span>
+                        <h3>Quality Products</h3>
+                        <p>We offer only the best products sourced from trusted suppliers.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="icon">⭐</span>
+                        <h3>Fast Shipping</h3>
+                        <p>Get your orders delivered quickly with our reliable shipping partners.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="icon">💬</span>
+                        <h3>Excellent Support</h3>
+                        <p>Our customer support team is here to help you 24/7 with any inquiries.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="icon">💳</span>
+                        <h3>Secure Payments</h3>
+                        <p>Your payment information is safe with our secure payment gateways.</p>
+                    </div>
+                </div>
+
+
+            </section>
+
+            <section id="products">
+                <h1 class="products-title">Our Products</h1>
+                <h2 class="products-subtitle">Browse Our Best Sellers</h2>
+                <div class="product-list">
+                    <div class="product-item">
+                        <div class="level">Product 1</div>
+                        <img src="product1.jpg" alt="Product 1 Image">
+                        <p class="product-description">Description for product 1</p>
+                        <p class="product-price">Price: £10.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 2</div>
+                        <img src="product2.jpg" alt="Product 2 Image">
+                        <p class="product-description">Description for product 2</p>
+                        <p class="product-price">Price: £20.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 3</div>
+                        <img src="product3.jpg" alt="Product 3 Image">
+                        <p class="product-description">Description for product 3</p>
+                        <p class="product-price">Price: £30.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 4</div>
+                        <img src="product4.jpg" alt="Product 4 Image">
+                        <p class="product-description">Description for product 4</p>
+                        <p class="product-price">Price: £40.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 5</div>
+                        <img src="product5.jpg" alt="Product 5 Image">
+                        <p class="product-description">Description for product 5</p>
+                        <p class="product-price">Price: £50.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 6</div>
+                        <img src="product6.jpg" alt="Product 6 Image">
+                        <p class="product-description">Description for product 6</p>
+                        <p class="product-price">Price: £60.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 7</div>
+                        <img src="product7.jpg" alt="Product 7 Image">
+                        <p class="product-description">Description for product 7</p>
+                        <p class="product-price">Price: £60.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                    <div class="product-item">
+                        <div class="level">Product 8</div>
+                        <img src="product8.jpg" alt="Product 8 Image">
+                        <p class="product-description">Description for product 8</p>
+                        <p class="product-price">Price: £60.00</p>
+                        <button class="select-btn">Select</button>
+                    </div>
+                </div>
+
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+
+                <div class="contact-container">
+                    <form id="contact-form" class="contact-form">
+                        <label for="name">Name: </label>
+                        <input type="text" id="contact-name" name="name" required>
+
+                        <label for="email">Email: </label>
+                        <input type="email" id="contact-email" name="email" required>
+
+                        <label for="message">Message: </label>
+                        <textarea id="contact-message" name="message" rows="5" cols="40" required></textarea>
+
+                        <button type="submit">Submit Message</button>
+                    </form>
+
+                    <div class="contact-info">
+                        <h3>Our Contact Information</h3>
+                        <p><span class="icon">📧</span>Email: myshop@email.com</p>
+                        <p><span class="icon">📞</span>Phone: +44 1234 567890</p>
+                        <p><span class="icon">📍</span>Address: 123 Shop St, London, UK</p>
+                    
+                        <div class="map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19897.123456789!2d-0.1277583!3d51.5073509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b3333333333%3A0xabcdefabcdefabcd!2sLondon%2C%20UK!5e0!3m2!1sen!2sus!4v1610000000000!5m2!1sen!2sus"
+                                width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+        <footer class="shop-footer">
+            <p>&copy; 2024 My Shop. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#top">Back to top</a>
+                <a href="#features">Features</a>
+                <a href="#products">Products</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </footer>
+        
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
